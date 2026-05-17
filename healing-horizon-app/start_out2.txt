@@ -1,0 +1,58 @@
+
+> healing-horizon-app@0.1.0 start
+> react-scripts start
+
+(node:17288) [DEP_WEBPACK_DEV_SERVER_HTTPS] DeprecationWarning: 'https' option is deprecated. Please use the 'server' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:17288) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:17288) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+Starting the development server...
+
+
+<--- Last few GCs --->
+
+[17288:000001E286441000]     5588 ms: Mark-Compact 219.3 (245.7) -> 132.5 (203.1) MB, pooled: 3 MB, 61.86 / 0.00 ms  (average mu = 0.977, current mu = 0.965) allocation failure; GC in old space requested
+[17288:000001E286441000]     6170 ms: Scavenge 155.2 (207.6) -> 143.1 (205.2) MB, pooled: 3 MB, 4.16 / 0.00 ms  (average mu = 0.977, current mu = 0.965) allocation failure; 
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+
+ 1: 00007FF7E5B2BA4B 
+ 2: 00007FF7E5A953F8 
+ 3: 00007FF7E6622D81 
+ 4: 00007FF7E660FB86 
+ 5: 00007FF7E60D312E 
+ 6: 00007FF7E5E92CC6 
+ 7: 00007FF7E63A7F13 
+ 8: 00007FF7E63A8388 
+ 9: 00007FF7E63B2AEE 
+10: 00007FF7E639DBF8 
+11: 00007FF7E63A0D77 
+12: 00007FF7E6399C1A 
+13: 00007FF7E639D166 
+14: 00007FF7E63A1E02 
+15: 00007FF7E63A09D3 
+16: 00007FF7E6399C1A 
+17: 00007FF7E6399DB4 
+18: 00007FF7E639A961 
+19: 00007FF7E63A0BB8 
+20: 00007FF7E6399C1A 
+21: 00007FF7E639D21D 
+22: 00007FF7E63A033A 
+23: 00007FF7E6399C1A 
+24: 00007FF7E63A33D5 
+25: 00007FF7E6397ED2 
+26: 00007FF7E6397AE0 
+27: 00007FF7E6387548 
+28: 00007FF7E6589918 
+29: 00007FF7E6582D58 
+30: 00007FF7E6587FDC 
+31: 00007FF7E658D2C8 
+32: 00007FF7E660A827 
+33: 00007FF7E660A574 
+34: 00007FF7E5AA3314 
+35: 00007FF7E5AA3904 
+36: 00007FF78660FBC7 
